@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "456668898172",
+    "firebase_url": "https://bus-booking-2169f-default-rtdb.firebaseio.com",
+    "project_id": "bus-booking-2169f",
+    "storage_bucket": "bus-booking-2169f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456668898172:android:2cb403cfe7f55b5f75baf9",
+        "android_client_info": {
+          "package_name": "com.example.agrishop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfrVD7lCPAggsWYpjsxFhx7C7hFhpXCjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456668898172:android:65b48edd1ec6f55a75baf9",
+        "android_client_info": {
+          "package_name": "com.example.bus_booking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfrVD7lCPAggsWYpjsxFhx7C7hFhpXCjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
