@@ -44,5 +44,4 @@ The application is structured into several key activities:
 *   **Product Handling**: Upload_Food, Delete_Product, Food, Details_Activity.
 *   **Order System**: Place_Order, MY_Order, My_Cart, Order.
 
-## License
-[Add License Information Here]
+
